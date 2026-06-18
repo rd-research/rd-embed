@@ -1,0 +1,44 @@
+{
+  "stage1_checkpoint": "<PATH TO STAGE 1 CHECKPOINT>",
+  "stage2_checkpoint": "<PATH TO STAGE 2 CHECKPOINT>",
+  "stage1_model": {
+    "base_model": "abhinand/MedEmbed-large-v0.1",
+    "projection_dim": 512,
+    "projection_hidden_dim": 1024,
+    "projection_dropout": 0.1,
+    "temperature": 0.05,
+    "loss_type": "infonce",
+    "bidirectional_loss": true,
+    "freeze_encoder": false
+  },
+  "model": {
+    "clinical_model_choice": "gatortron",
+    "clinical_model": "UFNLP/gatortron-base",
+    "clinical_pooling": "cls",
+    "clinical_use_gradient_checkpointing": false,
+    "freeze_clinical_encoder": false,
+    "projection_dim": 512,
+    "clinical_projection_hidden_dim": 1024,
+    "clinical_projection_dropout": 0.1,
+    "temperature": 0.05,
+    "loss_type": "in_batch",
+    "bidirectional": true,
+
+    "snomed_input_dim": 512,
+    "snomed_output_dim": 512,
+    "snomed_hidden_dim": 1024,
+    "snomed_dropout": 0.1,
+    "use_snomed_bridge": true,
+    "snomed_bridge_text_snomed_weight": 0.3,
+    "snomed_bridge_overlap_weight": 0.0
+  },
+  "snomed": {
+    "use_hierarchy": true,
+    "hierarchy_weight": 0.3,
+    "snomed_embeddings_path": "<PATH TO SNOMED EMBEDDINGS>"
+  },
+  "device": "mps",
+  "num_workers": 1,
+  "pin_memory": false,
+  "mixed_precision": true
+}

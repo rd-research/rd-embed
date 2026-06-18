@@ -1,0 +1,18 @@
+{
+  "model": {
+    "checkpoint": "<PATH TO STAGE 3 / HGT CHECKPOINT>",
+    "cache_path": "<PATH TO STAGE 3 CACHE>",
+    "architecture": "HGT",
+    "projection_dim": 512,
+    "num_heads": 4,
+    "num_layers": 1,
+    "dropout": 0.2,
+    "residual_weight": 0.5,
+    "temperature": 0.05,
+    "device": "mps"
+  },
+  "device": "mps",
+  "num_workers": 1,
+  "pin_memory": false,
+  "mixed_precision": true
+}

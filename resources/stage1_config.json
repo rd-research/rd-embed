@@ -1,0 +1,13 @@
+{
+  "model": {
+    "checkpoint": "<PATH TO CHECKPOINT>",
+    "base_model": "abhinand/MedEmbed-large-v0.1",
+    "projection_dim": 512,
+    "projection_hidden_dim": 1024,
+    "projection_dropout": 0.1,
+    "temperature": 0.05,
+    "loss_type": "infonce",
+    "bidirectional_loss": true,
+    "freeze_encoder": false
+  }
+}
